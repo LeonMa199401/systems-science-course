@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" role="img" aria-label="三论同出：三条问题线汇入同一个时代条件">
+  <title>图 1-1 三论同出：三条问题线汇入同一个时代条件</title>
+  <desc>左列三条问题线（生物机体论争、防空火控难题、电信与密码需求）经过中间的时代条件（战争工业组织压力、硬件就绪、跨学科会议制度），分别推动一般系统论、控制论、信息论的诞生。</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="560" fill="#FFFFFF"/>
+  <g font-family="Microsoft YaHei, SimHei, sans-serif">
+    <rect x="30" y="64" width="236" height="104" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.2"/>
+    <text x="48" y="96" font-size="16" font-weight="bold" fill="#8B1E3F">问题线一：生物机体论争</text>
+    <text x="48" y="124" font-size="13" fill="#333333">贝塔朗菲：反对把生命体</text>
+    <text x="48" y="146" font-size="13" fill="#333333">机械地拆成一堆零件</text>
+    <rect x="30" y="194" width="236" height="104" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.2"/>
+    <text x="48" y="226" font-size="16" font-weight="bold" fill="#8B1E3F">问题线二：防空火控难题</text>
+    <text x="48" y="254" font-size="13" fill="#333333">维纳＋毕格罗：命中要算</text>
+    <text x="48" y="276" font-size="13" fill="#333333">提前量，还得会纠偏</text>
+    <rect x="30" y="324" width="236" height="104" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.2"/>
+    <text x="48" y="356" font-size="16" font-weight="bold" fill="#8B1E3F">问题线三：电信与密码</text>
+    <text x="48" y="384" font-size="13" fill="#333333">贝尔实验室：噪声里怎样</text>
+    <text x="48" y="406" font-size="13" fill="#333333">把符号原样传过去</text>
+    <rect x="330" y="64" width="252" height="364" rx="10" fill="#F5F5F5" stroke="#999999" stroke-width="1"/>
+    <text x="456" y="98" font-size="17" font-weight="bold" fill="#333333" text-anchor="middle">共同的时代条件</text>
+    <text x="350" y="142" font-size="14" font-weight="bold" fill="#8B1E3F">① 战争工业的组织压力</text>
+    <text x="350" y="166" font-size="12.5" fill="#555555">空战、后勤与大动员把信息、</text>
+    <text x="350" y="185" font-size="12.5" fill="#555555">控制推成胜负问题</text>
+    <text x="350" y="222" font-size="14" font-weight="bold" fill="#8B1E3F">② 硬件零件到位</text>
+    <text x="350" y="246" font-size="12.5" fill="#555555">电子管、雷达、伺服电机、</text>
+    <text x="350" y="265" font-size="12.5" fill="#555555">早期电子计算机</text>
+    <text x="350" y="302" font-size="14" font-weight="bold" fill="#8B1E3F">③ 跨学科会议制度</text>
+    <text x="350" y="326" font-size="12.5" fill="#555555">梅西会议 1946—1953：不同学科</text>
+    <text x="350" y="345" font-size="12.5" fill="#555555">的人坐一桌吵出共同语言</text>
+    <line x1="350" y1="372" x2="562" y2="372" stroke="#BBBBBB" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="456" y="398" font-size="13" font-weight="bold" fill="#8B1E3F" text-anchor="middle">问题在前，综合在后</text>
+    <rect x="644" y="64" width="246" height="104" rx="10" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.6"/>
+    <text x="664" y="96" font-size="16" font-weight="bold" fill="#8B1E3F">一般系统论</text>
+    <text x="664" y="122" font-size="12.5" fill="#333333">1937 首提｜1945 论文</text>
+    <text x="664" y="144" font-size="12.5" fill="#333333">1968 出版专著</text>
+    <rect x="644" y="194" width="246" height="104" rx="10" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.6"/>
+    <text x="664" y="226" font-size="16" font-weight="bold" fill="#8B1E3F">控制论</text>
+    <text x="664" y="252" font-size="12.5" fill="#333333">1943 奠基论文｜1947 命名</text>
+    <text x="664" y="274" font-size="12.5" fill="#333333">1948《控制论》成书</text>
+    <rect x="644" y="324" width="246" height="104" rx="10" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.6"/>
+    <text x="664" y="356" font-size="16" font-weight="bold" fill="#8B1E3F">信息论</text>
+    <text x="664" y="382" font-size="12.5" fill="#333333">1920 年代度量研究｜1944 成稿</text>
+    <text x="664" y="404" font-size="12.5" fill="#333333">1948 两期论文｜1949 密码论文</text>
+    <line x1="270" y1="116" x2="324" y2="116" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="270" y1="246" x2="324" y2="246" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="270" y1="376" x2="324" y2="376" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="586" y1="116" x2="638" y2="116" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="586" y1="246" x2="638" y2="246" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr)"/>
+    <line x1="586" y1="376" x2="638" y2="376" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr)"/>
+    <rect x="30" y="468" width="860" height="56" rx="8" fill="#8B1E3F"/>
+    <text x="460" y="502" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1948 年不是奇迹年，是结账年：难题在前，硬件就绪，理论结账</text>
+    <text x="30" y="548" font-size="12" fill="#888888">注：箭头表示问题与时代条件对理论的推动关系，不是人物师承；各论节点以公开学科史文献为准。</text>
+  </g>
+</svg>
