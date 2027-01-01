@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" role="img" aria-label="院子那堵墙：系统、边界与环境">
+  <title>图 2-1 院子那堵墙：系统、边界与环境</title>
+  <desc>以院子围墙类比系统边界：内部是人、树、水管等要素及其关系，外部是环境，水、钱、气、人、信息、责任等跨过边界双向交换；右侧列出系统三问与边界四查。</desc>
+  <defs>
+    <marker id="arr3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="560" fill="#FFFFFF"/>
+  <g font-family="Microsoft YaHei, SimHei, sans-serif">
+    <rect x="24" y="48" width="560" height="452" rx="10" fill="#F5F5F5" stroke="#CCCCCC" stroke-width="1"/>
+    <text x="40" y="76" font-size="15" font-weight="bold" fill="#555555">环境（院墙之外）</text>
+    <text x="40" y="98" font-size="12.5" fill="#555555">街坊、天气、上下游、管这片儿的规则：不进内部清单，却一直打交道</text>
+    <text x="40" y="126" font-size="12.5" fill="#8B1E3F">↑↓ 跨边界交换（接口）：下面这几样东西一直在翻墙</text>
+    <rect x="60" y="150" width="488" height="320" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.8"/>
+    <text x="92" y="200" font-size="15" font-weight="bold" fill="#8B1E3F">系统（院墙之内）</text>
+    <rect x="84" y="214" width="132" height="56" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.2"/>
+    <text x="150" y="247" font-size="13" fill="#333333" text-anchor="middle">要素：人</text>
+    <rect x="236" y="214" width="132" height="56" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.2"/>
+    <text x="302" y="247" font-size="13" fill="#333333" text-anchor="middle">要素：树、水管</text>
+    <rect x="388" y="214" width="132" height="56" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.2"/>
+    <text x="454" y="247" font-size="13" fill="#333333" text-anchor="middle">要素：灶台</text>
+    <rect x="84" y="292" width="436" height="62" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.2"/>
+    <text x="302" y="318" font-size="13" fill="#333333" text-anchor="middle">关系：谁给谁浇水、谁往谁家排水、</text>
+    <text x="302" y="340" font-size="13" fill="#333333" text-anchor="middle">电线从哪家接、钱怎么分</text>
+    <text x="92" y="396" font-size="14" font-weight="bold" fill="#8B1E3F">边界（围墙）：分析者画的那条区分线</text>
+    <text x="92" y="420" font-size="12.5" fill="#555555">谁画的？画在哪？谁被划到了线外？</text>
+    <text x="92" y="442" font-size="12.5" fill="#555555">线内是系统，线外是环境；线一挪，账就变。</text>
+    <rect x="78" y="132" width="104" height="36" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="130" y="155" font-size="12.5" font-weight="bold" fill="#8B1E3F" text-anchor="middle">水、钱</text>
+    <rect x="196" y="132" width="104" height="36" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="248" y="155" font-size="12.5" font-weight="bold" fill="#8B1E3F" text-anchor="middle">电、废气</text>
+    <rect x="314" y="132" width="104" height="36" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="366" y="155" font-size="12.5" font-weight="bold" fill="#8B1E3F" text-anchor="middle">人、信息</text>
+    <rect x="432" y="132" width="104" height="36" rx="8" fill="#FFFFFF" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="484" y="155" font-size="12.5" font-weight="bold" fill="#8B1E3F" text-anchor="middle">责任、补偿</text>
+    <rect x="612" y="48" width="284" height="452" rx="10" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1"/>
+    <text x="632" y="84" font-size="16" font-weight="bold" fill="#8B1E3F">系统三问</text>
+    <text x="632" y="118" font-size="13.5" font-weight="bold" fill="#333333">① 算谁？</text>
+    <text x="632" y="140" font-size="12.5" fill="#555555">单位先定：一个人、一家店、</text>
+    <text x="632" y="158" font-size="12.5" fill="#555555">一条河，还是一个行业？</text>
+    <text x="632" y="194" font-size="13.5" font-weight="bold" fill="#333333">② 里头有谁？</text>
+    <text x="632" y="216" font-size="12.5" fill="#555555">哪几样算要素，哪几样在外头？</text>
+    <text x="632" y="250" font-size="13.5" font-weight="bold" fill="#333333">③ 什么在翻墙？</text>
+    <text x="632" y="272" font-size="12.5" fill="#555555">水、电、钱、气、人、信息、责任，</text>
+    <text x="632" y="290" font-size="12.5" fill="#555555">每一样都是一条接口。</text>
+    <line x1="632" y1="316" x2="876" y2="316" stroke="#D9D9D9" stroke-width="1"/>
+    <text x="632" y="344" font-size="14" font-weight="bold" fill="#8B1E3F">边界四查（速记）</text>
+    <text x="632" y="370" font-size="12.5" fill="#333333">一查单位｜账是算给谁看的</text>
+    <text x="632" y="394" font-size="12.5" fill="#333333">二查进出｜什么在翻墙</text>
+    <text x="632" y="418" font-size="12.5" fill="#333333">三查归属｜成本落在谁家</text>
+    <text x="632" y="442" font-size="12.5" fill="#333333">四查口径｜换个人画会怎样</text>
+    <text x="24" y="534" font-size="12" fill="#888888">注：本图为概念关系示意，非实测数据；箭头与标签表示跨边界交换，不表示具体流量。</text>
+  </g>
+</svg>
