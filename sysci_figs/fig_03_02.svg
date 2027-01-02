@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="一窗受理集成服务的五步流程">
+  <title>图 3-2 一窗受理、集成服务：群众只走两步，后台重排五步</title>
+  <desc>流程示意：群众递一套材料，综合窗口统一受理，后台按责转办并联审批，依靠省级公共数据共享清单核验证照，最后由统一窗口出件并快递送达；虚线为后台数据共享对转办与核验的支撑。</desc>
+  <defs>
+    <marker id="arr5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8B1E3F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="440" fill="#FFFFFF"/>
+  <g font-family="Microsoft YaHei, SimHei, sans-serif">
+    <text x="30" y="38" font-size="15" font-weight="bold" fill="#8B1E3F">一窗受理、集成服务：群众只出面两次，后台重排五步</text>
+    <rect x="30" y="56" width="160" height="124" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="46" y="84" font-size="14" font-weight="bold" fill="#8B1E3F">① 递一套材料</text>
+    <text x="46" y="110" font-size="12.5" font-weight="bold" fill="#333333">一个门、一个窗</text>
+    <text x="46" y="134" font-size="12" fill="#555555">取号、交材料，</text>
+    <text x="46" y="152" font-size="12" fill="#555555">不再分头跑部门</text>
+    <rect x="210" y="56" width="160" height="124" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="226" y="84" font-size="14" font-weight="bold" fill="#8B1E3F">② 综合窗受理</text>
+    <text x="226" y="110" font-size="12.5" font-weight="bold" fill="#333333">按「一件事」摆窗</text>
+    <text x="226" y="134" font-size="12" fill="#555555">投资、商事、不动产、</text>
+    <text x="226" y="152" font-size="12" fill="#555555">公安、公积金等分领域</text>
+    <rect x="390" y="56" width="160" height="124" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="406" y="84" font-size="14" font-weight="bold" fill="#8B1E3F">③ 后台转办</text>
+    <text x="406" y="110" font-size="12.5" font-weight="bold" fill="#333333">按责转办·并联审批</text>
+    <text x="406" y="134" font-size="12" fill="#555555">中心统一分派，</text>
+    <text x="406" y="152" font-size="12" fill="#555555">部门由串联改并联</text>
+    <rect x="570" y="56" width="160" height="124" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="586" y="84" font-size="14" font-weight="bold" fill="#8B1E3F">④ 数据核验</text>
+    <text x="586" y="110" font-size="12.5" font-weight="bold" fill="#333333">证照免提交</text>
+    <text x="586" y="134" font-size="12" fill="#555555">清单里的证明，</text>
+    <text x="586" y="152" font-size="12" fill="#555555">窗口自己调取，免补交</text>
+    <rect x="750" y="56" width="160" height="124" rx="10" fill="#FBEDF0" stroke="#8B1E3F" stroke-width="1.4"/>
+    <text x="766" y="84" font-size="14" font-weight="bold" fill="#8B1E3F">⑤ 统一出件</text>
+    <text x="766" y="110" font-size="12.5" font-weight="bold" fill="#333333">一次办结·快递送达</text>
+    <text x="766" y="134" font-size="12" fill="#555555">结果从同一个窗口</text>
+    <text x="766" y="152" font-size="12" fill="#555555">交到办事人手里</text>
+    <line x1="190" y1="118" x2="206" y2="118" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr5)"/>
+    <line x1="370" y1="118" x2="386" y2="118" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr5)"/>
+    <line x1="550" y1="118" x2="566" y2="118" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr5)"/>
+    <line x1="730" y1="118" x2="746" y2="118" stroke="#8B1E3F" stroke-width="1.6" marker-end="url(#arr5)"/>
+    <rect x="30" y="252" width="880" height="48" rx="8" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+    <text x="470" y="281" font-size="13" font-weight="bold" fill="#8B1E3F" text-anchor="middle">后台支撑：省级公共数据共享清单（2017 年 3 月首批：29 个省级部门、2600 个数据项）</text>
+    <line x1="470" y1="250" x2="470" y2="188" stroke="#8B1E3F" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr5)"/>
+    <line x1="650" y1="250" x2="650" y2="188" stroke="#8B1E3F" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr5)"/>
+    <text x="30" y="330" font-size="13" fill="#555555">读法：先看上面五步实线——群众只出现在第一步和最后一步；</text>
+    <text x="30" y="352" font-size="13" fill="#555555">再看虚线——后台的数据共享，把第四步从「群众交证明」变成「窗口自己调」；</text>
+    <text x="30" y="374" font-size="13" fill="#555555">人没换，变的是部门与部门之间怎么接。</text>
+    <text x="30" y="404" font-size="12" fill="#888888">注：流程为机制示意，非某一地办事指南原文；窗口归并与清单数字据《今日浙江》综述。</text>
+  </g>
+</svg>
